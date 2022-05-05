@@ -28,7 +28,7 @@ Or
 $ make acceptance
 ```
 
-**DO NOT** remove the `-v` - terraform testing needs this (don't ask me why). This will recursively run all tests, including acceptance tests.
+**DO NOT** remove the `-v` - terraform testing needs this. This will recursively run all tests, including acceptance tests.
 
 ### Testing Federated repos
 
