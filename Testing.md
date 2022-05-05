@@ -25,7 +25,7 @@ A crucial env var to set is `TF_ACC=true` - you can literally set `TF_ACC` to an
 You can then run the tests as
 
 ```sh
-$ go test -v ./pkg/...
+$ go test -v -p 1 ./pkg/...
 ```
 
 Or
