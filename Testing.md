@@ -54,6 +54,10 @@ Set the env var to the second Artifactory instance URL. This is the URL that wil
 ```sh
 $ export ARTIFACTORY_URL_2=http://artifactory-2:8081
 ```
+Internal docker hostname also can be used, but with the port 9081:
+```sh
+$ export ARTIFACTORY_URL_2=http://host.docker.internal:9081
+```
 
 Run all the acceptance tests as usual
 ```sh
